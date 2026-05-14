@@ -1,0 +1,60 @@
+PROPAGACION LIBRE FANTOMA CIRS-015
+
+REGION 9
+
+GEOMETRIA:
+----------
+Distancia Fuente-Sensor: 36,48.5,63   cm
+Distancia Fuente-Objeto: 37,24.5,10 cm
+Distancia Fuente-Mascara: 2.2 (X=1.8)  cm
+
+
+CONDICIONES FUENTE:
+-------------------
+Marca: Hamamatsu
+Modelo: L6602
+Anodo: W
+Ventana: Berilio
+Voltaje Fuente: 28 kV
+Corriente Fuente: 60uA
+Colimador:
+Diámetro de salida = 2mm
+
+
+
+CCONFIG DETECTOR:
+----------------
+Tipe: MP3RX, fine pitch (55um pixel pitch).
+Operation Mode: Pixels
+Preamp Gain: N/A.
+No. series: J08-W004. Unit 110.
+Polaridad del sensor: N-on-P.
+Material del sensor: Si, 0.3mm.
+Vsensor: -10V
+Isensor: 17uA
+
+ENERGY WINDOWS:
+---------------
+THL = 3.96 keV-------none
+
+
+
+TIEMPOS DE EXPOSICION (?):
+----------------------
+Cada paso de dithering fue de 10 um
+
+
+RAW:
+Tproyeccion = 360s.
+nProyecciones = 36
+Modo: Frames
+tiempo_Frames = 10s.
+FF:
+Texp = 60
+Tframe = 15
+nFrames = 4
+
+
+TOMAS REALIZADAS:
+--------------------------
+
